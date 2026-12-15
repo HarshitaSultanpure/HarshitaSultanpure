@@ -18,7 +18,7 @@
 
  📫 Reach me out - **harshitasultan30304@gmail.com📧**
 
- 📄 Know about my experiences - [Peep_My_CV👀](https://drive.google.com/file/d/1xV-8qDs89OC578f8Pn0pY-3Z11vtCMaE/view?usp=sharing)
+ 📄 Know about my experiences - [Peep_My_CV👀](https://drive.google.com/file/d/1O_UOxgNPCEzJpoNWAuOLpFjMrmlxo2aD/view?usp=sharing)
 
  👨‍💻 All of my projects are available at - [Peek_My_Work💼](https://harshitasultanpure.github.io/Portfolio/)
 
